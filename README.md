@@ -150,11 +150,35 @@ More competitions, prototypes, and lessons along the way.
 
 ---
 
-## 🐍 Watch the snake eat my contributions
+name: Generate Contribution Snake
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/harshitha027-gif/harshitha027-gif/output/github-snake.svg)
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
----
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: harshitha027-gif
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 ## 🤝 Find me here
 
