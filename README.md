@@ -121,43 +121,48 @@ More competitions, prototypes, and lessons along the way.
 
 ## 🛠️ Tech stack
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React" />   \<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI" />   \<img src="[https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" />   \<img src="[https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)" alt="Supabase" />   \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)" alt="Firebase" />   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="PostgreSQL" />   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker" />   \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" alt="OpenCV" />   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" alt="TensorFlow" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ## 📊 GitHub in numbers
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4&rank_icon=github](https://github-readme-stats.vercel.app/api?username=harshitha027-gif\&show_icons=true\&hide_border=true\&bg_color=101820\&title_color=38BDF8\&icon_color=38BDF8\&text_color=E8EEF4\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif&hide_border=true&background=101820&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E8EEF4&dates=526477](https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif\&hide_border=true\&background=101820\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=E8EEF4\&dates=526477)" alt="GitHub streak" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4)
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4](https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif\&layout=compact\&hide_border=true\&bg_color=101820\&title_color=38BDF8\&text_color=E8EEF4)" alt="Most used languages" /> \</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif&hide_border=true&background=101820&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E8EEF4&dates=526477)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4)
 
 ---
 
 ## 🐍 Watch the snake eat my contributions
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/harshitha027-gif/harshitha027-gif/output/github-snake.svg](https://raw.githubusercontent.com/harshitha027-gif/harshitha027-gif/output/github-snake.svg)" alt="GitHub contribution snake" />
-\</p>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/harshitha027-gif/harshitha027-gif/output/github-snake.svg)
 
 ---
 
 ## 🤝 Find me here
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/harshitha027-gif](https://github.com/harshitha027-gif)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-101820?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/harshitha-karri/](https://www.linkedin.com/in/harshitha-karri/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:harshithakarri61\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshitha027-gif)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitha-karri/)
+[![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshithakarri61@gmail.com)
 
-\<p align="center">
-&#x20; \<i>Most of what I build starts as an idea. The interesting part is making it work.\</i>
-\</p>
+*Most of what I build starts as an idea. The interesting part is making it work.*
 
 \</p>
 \`\`\`
