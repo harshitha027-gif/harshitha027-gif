@@ -1,7 +1,7 @@
 
 <!-- ================= HEADER ================= -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,100:0284C7&height=200&section=header&text=HARSHITHA%20KARRI&fontSize=44&fontColor=E8EEF4&animation=fadeIn&fontAlignY=38&desc=Building%20Beyond%20the%20Prompt&descSize=18&descAlignY=60" />
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:101820,100:0284C7&height=200&section=header&text=HARSHITHA%20KARRI&fontSize=44&fontColor=E8EEF4&animation=fadeIn&fontAlignY=38&desc=Building%20Beyond%20the%20Prompt&descSize=18&descAlignY=60)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=850&lines=I+build+things+that+solve+real+problems.;AI+systems%2C+computer+vision%2C+and+security.;From+hackathon+prototypes+to+working+products.;Build.+Break.+Understand.+Build+better." />
@@ -50,7 +50,7 @@ Built with **Team Timepass** for the Google AI Buildathon.
 
 ```bash
 npx haltwire init
-````
+```
 
 [GitHub Repository](https://github.com/Boredem125/haltwire) · [npm Package](https://www.npmjs.com/package/haltwire)
 
@@ -107,13 +107,13 @@ A browser-based holographic interface controlled by hand gestures. Move, rotate,
 
 I like building under constraints. Short timelines, unfamiliar problem statements, quick decisions, and teams trying to turn an idea into something demonstrable.
 
-| Recognition                       | Result                 |
-| --------------------------------- | ---------------------- |
-| Encode 2K24                       | 🥇 Winner              |
-| Google AI Buildathon              | Top 10 among 227 teams |
-| Google AI Buildathon              | Regional Finalist      |
-| Multiple hackathons               | Top 5 finishes         |
-| National & state-level hackathons | Participant            |
+| Recognition | Result |
+|---|---|
+| Encode 2K24 | 🥇 Winner |
+| Google AI Buildathon | Top 10 among 227 teams |
+| Google AI Buildathon | Regional Finalist |
+| Multiple hackathons | Top 5 finishes |
+| National & state-level hackathons | Participant |
 
 More competitions, prototypes, and lessons along the way.
 
@@ -142,51 +142,42 @@ More competitions, prototypes, and lessons along the way.
 
 ## 📊 GitHub in numbers
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4&rank_icon=github" alt="GitHub Stats" />
+</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif&hide_border=true&background=101820&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E8EEF4&dates=526477)
+<p align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif&hide_border=true&background=101820&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E8EEF4&dates=526477" alt="GitHub Streak" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4" alt="Top Languages" />
+</p>
 
 ---
 
-name: Generate Contribution Snake
+## 🐍 Watch the snake eat my contributions
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
+<p align="center">
+  <img src="https://raw.githubusercontent.com/harshitha027-gif/harshitha027-gif/output/github-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: harshitha027-gif
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Publish snake
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+---
 
 ## 🤝 Find me here
 
-[![GitHub](https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshitha027-gif)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitha-karri/)
-[![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshithakarri61@gmail.com)
+<p align="center">
+  <a href="https://github.com/harshitha027-gif">
+    <img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/harshitha-karri/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:harshithakarri61@gmail.com">
+    <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-*Most of what I build starts as an idea. The interesting part is making it work.*
-
-\</p>
-\`\`\`
+<p align="center">
+  <i>Most of what I build starts as an idea. The interesting part is making it work.</i>
+</p>
