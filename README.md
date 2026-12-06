@@ -142,13 +142,9 @@ More competitions, prototypes, and lessons along the way.
 
 ## 📊 GitHub in numbers
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4&rank_icon=github" alt="GitHub Stats" />
-</p>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=harshitha027-gif&show_icons=true&hide_border=true&bg_color=101820&title_color=38BDF8&icon_color=38BDF8&text_color=E8EEF4)
 
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=harshitha027-gif&hide_border=true&background=101820&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E8EEF4&dates=526477" alt="GitHub Streak" />
-</p>
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitha027-gif&layout=compact&hide_border=true&bg_color=101820&title_color=38BDF8&text_color=E8EEF4" alt="Top Languages" />
