@@ -43,9 +43,6 @@ Built with **Team Timepass** for the Google AI Buildathon.
 
 **My contributions:** AI/ML, integrations, and outreach.
 
-🏆 Top 10 among 227 teams in the prototype round  
-🎯 Selected for the regional finals
-
 **Try it:**
 
 ```bash
